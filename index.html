@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>رِحال</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="hero">
+  <h1>رِحال</h1>
+  <p>منصتك لتخطيط لرحلاتك بسهولة</p>
+  <button class="btn" onclick="showPopup()">ابدأ رحلتك</button>
+</section>
+
+<section class="features">
+  <h2>لماذا تختار رِحال؟</h2>
+  <div class="feature-box">
+    <div class="feature">  نساعدك لتخطيط لرحلاتك</div>
+    <div class="feature">واجهة بسيطة وسهلة الاستخدام</div>
+    <div class="feature">تنظيم رحلاتك في مكان واحد</div>
+  </div>
+</section>
+
+<section class="form-section">
+  <h2>حساب المستخدم</h2>
+
+  <!-- أزرار التبديل -->
+  <div class="tabs">
+    <button onclick="showLogin()">تسجيل الدخول</button>
+    <button onclick="showRegister()">إنشاء حساب</button>
+  </div>
+
+  <!-- نموذج تسجيل الدخول -->
+  <form id="loginForm" onsubmit="return loginUser()">
+    <input type="email" id="loginEmail" placeholder="البريد الإلكتروني">
+    <input type="password" id="loginPassword" placeholder="كلمة المرور">
+    <button class="submit-btn">دخول</button>
+  </form>
+
+  <!-- نموذج إنشاء حساب -->
+  <form id="registerForm" style="display:none;" onsubmit="return registerUser()">
+    <input type="text" id="registerName" placeholder="الاسم">
+    <input type="email" id="registerEmail" placeholder="البريد الإلكتروني">
+    <input type="password" id="registerPassword" placeholder="كلمة المرور">
+    <button class="submit-btn">إنشاء حساب</button>
+  </form>
+</section>
+
+<div class="popup" id="popup">
+  <div class="popup-content">
+    <p>أهلًا بك في رِحال</p>
+    <button class="btn" onclick="closePopup()">إغلاق</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
